@@ -1,0 +1,319 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap');
+
+/* Configurações Gerais - Inspirado na foto */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #D6D6D6;
+    /* Tom de cinza da imagem */
+    color: #1a1a1a;
+    padding: 40px 8%;
+    line-height: 1.4;
+}
+
+.page1 {
+    min-height: 100vh;
+}
+
+/* Cabeçalho superior */
+.contato-header {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    border-bottom: 2px solid #1a1a1a;
+    padding-bottom: 15px;
+    margin-bottom: 50px;
+    font-size: 11px;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.contato-header div span {
+    display: block;
+    font-weight: 400;
+    margin-top: 5px;
+}
+
+.links-topo a {
+    text-decoration: none;
+    color: #1a1a1a;
+    display: block;
+}
+
+/* Seção Principal: RESUME + Foto */
+.hero-section {
+
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 40px;
+    align-items: center;
+    margin-bottom: 60px;
+    margin-top: 30px;
+}
+
+
+.resume-title {
+    margin-left: 30px;
+    padding: 215px 100px;
+    border-right: 1px solid #1a1a1a33;
+    border-top: 1px solid #1a1a1a33;
+    border-radius: 15px;
+
+
+}
+
+
+.resume-title h1 {
+    font-size: clamp(60px, 10vw, 120px);
+    font-weight: 900;
+    line-height: 0.8;
+    letter-spacing: -4px;
+    margin-bottom: 20px;
+}
+
+.resume-title h2 {
+    font-size: 18px;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.perfil-texto {
+    max-width: 550px;
+    font-size: 14px;
+    text-align: justify;
+}
+
+.perfil-texto span {
+    font-weight: 700;
+}
+
+.foto-container img {
+    width: 100%;
+    height: 800px;
+    filter: grayscale(100%);
+    display: block;
+    border: 1px solid black;
+    border-radius: 20px;
+}
+
+/* Grid de Conteúdo: Lado Esquerdo (Work) | Lado Direito (Edu/Skills) */
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+}
+
+h3 {
+    border-bottom: 2px solid #1a1a1a;
+    padding-bottom: 5px;
+    margin-bottom: 25px;
+    font-size: 18px;
+    font-weight: 900;
+}
+
+.item {
+    margin-bottom: 30px;
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 5px;
+}
+
+.item-header h4 {
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.item-header span {
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.item p {
+    font-size: 13px;
+    color: #333;
+}
+
+/* Skills e Idiomas */
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 40px;
+}
+
+.skill-pill {
+    background: #1a1a1a;
+    color: #fff;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 400;
+}
+
+.idioma-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.dots {
+    display: flex;
+    gap: 5px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #1a1a1a;
+}
+
+.dot.empty {
+    background: transparent;
+    border: 1px solid #1a1a1a;
+}
+
+/* Footer com nome gigante */
+footer {
+    margin-top: 100px;
+    text-align: center;
+    overflow: hidden;
+}
+
+footer h1 {
+    font-size: clamp(10px, 15vw, 100px);
+    font-weight: 900;
+    text-transform: uppercase;
+    opacity: 0.15;
+    white-space: nowrap;
+    letter-spacing: -5px;
+}
+
+@media (max-width: 768px) {
+
+    .hero-section,
+    .content-grid,
+    .contato-header {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        
+    }
+
+    body {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .resume-title{
+      padding: 0px;
+      border: none;
+
+    }
+
+    footer h1{
+
+         font-size: clamp(30px, 15vw, 15px);
+         letter-spacing: 4px;
+
+    }
+}
+
+
+
+/* Animações de Entrada */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideRight {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes scaleUp {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Aplicando as animações nos elementos existentes */
+
+.resume-title {
+    animation: slideRight 1s ease-out;
+}
+
+.foto-container {
+    animation: scaleUp 1.2s ease-out;
+}
+
+.item {
+    animation: fadeInUp 0.8s ease-out backwards;
+}
+
+/* Delay para os itens da lista aparecerem um após o outro */
+.item:nth-child(2) { animation-delay: 0.2s; }
+.item:nth-child(3) { animation-delay: 0.4s; }
+.item:nth-child(4) { animation-delay: 0.6s; }
+
+/* Efeito Hover nas Skills (Pílulas) */
+.skill-pill {
+    transition: all 0.3s ease;
+    cursor: default;
+}
+
+.skill-pill:hover {
+    background: #555;
+    transform: translateY(-5s);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Efeito Interativo nos Links do Topo */
+.links-topo a {
+    transition: color 0.3s ease, padding-left 0.3s ease;
+}
+
+.links-topo a:hover {
+    color: #555;
+    padding-left: 10px;
+}
+
+/* Animação sutil no Footer */
+footer h1 {
+    transition: opacity 0.5s ease, letter-spacing 0.8s ease;
+}
+
+footer:hover h1 {
+    opacity: 0.4;
+    letter-spacing: 2px;
+}
